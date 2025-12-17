@@ -1,0 +1,12 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",    
+    "parameters": {
+    "namePrefix": { "value": "az104mon" },
+    "adminUsername": { "value": "azureuser" },
+    "vmSize": { "value": "Standard_B1s" },
+    "adminPublicKey": { "value": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIM1Wx8OrndWuJyL8ra3Fcw1LP4DcMtUfzhWFXARLw9SH az104-vm-demo" },
+    "alertEmail": { "value": "tukkapuramrevanthchary@gmail.com" },
+    "cpuThreshold": { "value": 80 }
+  }
+}
